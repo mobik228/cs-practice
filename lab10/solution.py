@@ -26,7 +26,7 @@ def transpose_matrix(matrix: list[list[float]]) -> list[list[float]]:
 
 
 def point_distance(first: list[float], second: list[float]) -> float:
-    result = np.linalg.solve(np.array(first), np.array(second))
+    result = np.linalg.norm(np.array(first)-np.array(second))
     return float(result)
 
 
