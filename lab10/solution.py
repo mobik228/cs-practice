@@ -40,4 +40,15 @@ def tensor_channel_mean(tensor: list) -> list:
 
 
 if __name__ == '__main__':
-  pass
+  print(make_table(3, 5))
+  print(rectangle([[1, 2, 3, 4, 5], [6, 7, 8, 9, 10]], 0, 2, 0, 2))
+  print(replace_rectangle([[8, 8, 8, 8, 8], [8, 8, 8, 8, 8]], 0, 2, 0, 2, 1))
+  print(matrix_vector_product([[12, 23, 24, 25], [30, 32, 33, 50]], [1, 1, 1, 1]))
+  print(transpose_matrix([[1, 2, 3, 4, 5], [6, 7, 8, 9, 10]]))
+  print(matrix_multiply([[1, 2], [2, 3], [4, 5]], [[12, 13, 14], [15, 16, 17]]))
+  print(point_distance([3.5, 4, 3.2], [5, 7, 8]))
+  print(solve_system([[2.0, 1.5], [3.6, 2.7]], [3.6, 4]))
+  print(tensor_channel_mean([
+    [[10, 20, 30], [40, 50, 60]],
+    [[70, 80, 90], [100, 110, 120]]
+]))
