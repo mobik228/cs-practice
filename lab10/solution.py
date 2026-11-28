@@ -40,8 +40,4 @@ def tensor_channel_mean(tensor: list) -> list:
 
 
 if __name__ == '__main__':
-    print(make_hours())
-    print(vector_report([0, 3, 6, 9, 12, 15, 18, 21]))
-    print(change_vector([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]))
-    print(cap_above([1, 1, 1, 1, 1], 0))
-    print(celsius_to_fahrenheit([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]))
+  pass
